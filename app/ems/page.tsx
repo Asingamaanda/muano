@@ -2,6 +2,7 @@ import Link from "next/link";
 import ContactFooter from "@/components/ContactFooter";
 import FadeInSection from "@/components/FadeInSection";
 import VimeoPortfolio from "@/components/VimeoPortfolio";
+import CreativeSessionForm from "@/components/CreativeSessionForm";
 
 const EMS_SITE_URL = "https://extraordinarymediasolutions.live";
 
@@ -99,13 +100,8 @@ export default function EMSPage() {
       </FadeInSection>
 
       <FadeInSection className="flex min-h-[55vh] items-center justify-center px-6 py-20">
-        <div className="text-center">
-          <Link
-            href="#"
-            className="inline-flex border border-white px-9 py-4 text-sm uppercase tracking-[0.16em] hover:-translate-y-0.5 hover:bg-white hover:text-black hover:shadow-glow"
-          >
-            Book a Creative Session
-          </Link>
+        <div className="w-full text-center">
+          <CreativeSessionForm />
           <p className="mt-12 font-display text-3xl uppercase tracking-[0.12em] text-white/85 sm:text-5xl">
             Built for creators. Trusted by brands. Led by Muano.
           </p>
