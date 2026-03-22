@@ -1,0 +1,20 @@
+.section-fade {
+  opacity: 0;
+  transform: translateY(36px) scale(0.98);
+  transition: opacity 800ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 800ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.section-fade.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.cinematic-vignette::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at center, transparent 35%, rgba(0, 0, 0, 0.82) 100%);
+}
