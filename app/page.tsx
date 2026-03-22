@@ -1,20 +1,32 @@
 import FadeInSection from "@/components/FadeInSection";
 import ContactFooter from "@/components/ContactFooter";
 import SplitSection from "@/components/SplitSection";
+import AutoplayVideo from "@/components/AutoplayVideo";
 import Link from "next/link";
 
 export default function HomePage() {
   return (
     <main className="relative min-h-screen overflow-x-clip bg-black text-white">
-      <video
-        className="pointer-events-none fixed inset-0 z-0 h-full w-full object-cover opacity-70"
+      <AutoplayVideo
+        className="pointer-events-none absolute inset-0 z-0 h-screen w-full object-cover opacity-70 will-change-transform [transform:translateZ(0)] lg:fixed lg:h-full"
         autoPlay
         muted
         loop
         playsInline
-        src="/videos/muano-landing.mp4"
+        preload="auto"
+        sources={[
+          {
+            src: "/videos/muano-landing-mobile.mp4",
+            type: "video/mp4",
+            media: "(max-width: 1024px)"
+          },
+          {
+            src: "/videos/muano-landing-lite.mp4",
+            type: "video/mp4"
+          }
+        ]}
       />
-      <div className="pointer-events-none fixed inset-0 z-0 bg-[linear-gradient(to_bottom,rgba(0,0,0,0.5),rgba(0,0,0,0.8)),radial-gradient(circle_at_center,rgba(255,255,255,0.12),transparent_55%)]" />
+      <div className="pointer-events-none absolute inset-0 z-0 h-screen bg-[linear-gradient(to_bottom,rgba(0,0,0,0.5),rgba(0,0,0,0.8)),radial-gradient(circle_at_center,rgba(255,255,255,0.12),transparent_55%)] lg:fixed lg:h-full" />
 
       <section className="relative z-10 flex min-h-screen items-center justify-center px-6 py-20 text-center">
         <div className="mx-auto max-w-4xl">
@@ -56,13 +68,14 @@ export default function HomePage() {
           </article>
 
           <article className="overflow-hidden border border-white/25 bg-black/40">
-            <video
+            <AutoplayVideo
               className="h-full w-full object-cover"
               autoPlay
               muted
               loop
               playsInline
-              src="/videos/muano-about-screenplay.mp4"
+              preload="metadata"
+              src="/videos/muano-about-screenplay-lite.mp4"
             />
           </article>
         </div>
@@ -92,7 +105,7 @@ export default function HomePage() {
           leftHref="/muano"
           leftTitle="Enter Muano"
           leftSubtitle="Creative Direction. Editing. Motion."
-          rightHref="/ems"
+          rightHref="/ems#live-site"
           rightTitle="Work With Us"
           rightSubtitle="Media Production. Branding. Events. extraordinarymediasolutions.live"
           floating

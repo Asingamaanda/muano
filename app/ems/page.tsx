@@ -3,6 +3,8 @@ import ContactFooter from "@/components/ContactFooter";
 import FadeInSection from "@/components/FadeInSection";
 import VimeoPortfolio from "@/components/VimeoPortfolio";
 
+const EMS_SITE_URL = "https://extraordinarymediasolutions.live";
+
 const services = [
   "Creative Direction & Video Editing",
   "Recording & Audio Production",
@@ -21,14 +23,49 @@ export default function EMSPage() {
             Extraordinary Media Solutions
           </h1>
           <p className="mt-6 text-lg text-white/85 sm:text-2xl">Led by Muano, we create media that moves brands.</p>
-          <Link
-            href="/"
-            className="mt-10 inline-flex border border-white px-6 py-3 text-xs uppercase tracking-[0.17em] hover:-translate-y-0.5 hover:bg-white hover:text-black"
-          >
-            Back Home
-          </Link>
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
+            <a
+              href={EMS_SITE_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex border border-white px-6 py-3 text-xs uppercase tracking-[0.17em] hover:-translate-y-0.5 hover:bg-white hover:text-black"
+            >
+              Open Live Site
+            </a>
+            <Link
+              href="/"
+              className="inline-flex border border-white/55 px-6 py-3 text-xs uppercase tracking-[0.17em] text-white/90 hover:-translate-y-0.5 hover:border-white hover:bg-white hover:text-black"
+            >
+              Back Home
+            </Link>
+          </div>
         </div>
       </section>
+
+      <FadeInSection id="live-site" className="min-h-screen px-6 py-20">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="font-display text-5xl uppercase tracking-[0.14em] sm:text-6xl">Live Website</h2>
+          <p className="mt-5 max-w-3xl text-base text-white/80 sm:text-lg">
+            The active EMS website is embedded below so visitors can browse it without leaving this experience.
+          </p>
+          <div className="mt-8 overflow-hidden border border-white/20 bg-black/60 shadow-[0_20px_70px_rgba(0,0,0,0.45)]">
+            <iframe
+              title="Extraordinary Media Solutions live site"
+              src={EMS_SITE_URL}
+              className="h-[78vh] w-full bg-black"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+          <p className="mt-4 text-xs uppercase tracking-[0.12em] text-white/60">
+            If your browser blocks embedded content, open it directly:
+            {" "}
+            <a href={EMS_SITE_URL} target="_blank" rel="noreferrer" className="text-white underline underline-offset-4">
+              extraordinarymediasolutions.live
+            </a>
+          </p>
+        </div>
+      </FadeInSection>
 
       <FadeInSection className="min-h-screen px-6 py-20">
         <div className="mx-auto max-w-6xl">

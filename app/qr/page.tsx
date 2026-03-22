@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-const SITE_URL = "https://extraordinarymediasolutions.live";
+const SITE_URL = "https://muano.netlify.app/";
 
 export default function QrPage() {
   return (
