@@ -6,7 +6,7 @@ export default function ContactFooter() {
       <div className="mx-auto flex w-full max-w-6xl flex-col items-center gap-4 text-center">
         <div className="flex flex-wrap items-center justify-center gap-3">
           <Link
-            href="https://wa.me/27723586167?text=Hi%20Muano%2C%20I%20would%20like%20to%20work%20with%20you."
+            href="https://wa.me/27623586167?text=Hi%20Muano%2C%20I%20would%20like%20to%20work%20with%20you."
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center justify-center border border-white px-5 py-3 text-xs uppercase tracking-[0.14em] hover:-translate-y-0.5 hover:bg-white hover:text-black"

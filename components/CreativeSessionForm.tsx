@@ -2,7 +2,7 @@
 
 import { FormEvent, useState } from "react";
 
-const WHATSAPP_NUMBER = "27723586167";
+const WHATSAPP_NUMBER = "27623586167";
 
 type SessionFormData = {
   fullName: string;

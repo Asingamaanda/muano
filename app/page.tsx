@@ -51,7 +51,7 @@ export default function HomePage() {
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
-                href="https://wa.me/27723586167?text=Hi%20Muano%2C%20I%20would%20like%20to%20work%20with%20you."
+                href="https://wa.me/27623586167?text=Hi%20Muano%2C%20I%20would%20like%20to%20work%20with%20you."
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex border border-white px-5 py-3 text-xs uppercase tracking-[0.14em] hover:-translate-y-0.5 hover:bg-white hover:text-black"
